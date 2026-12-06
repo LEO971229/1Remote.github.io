@@ -1,0 +1,1 @@
+Gemini MCP relay smoke test 2026-12-06
